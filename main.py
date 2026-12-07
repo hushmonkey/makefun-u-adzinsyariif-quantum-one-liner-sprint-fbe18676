@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "My quantum computer only works when observed, so I hired it a manager. Now it collapses into being productive whenever he's watching."
+LINE = "I'm in two states at once: finishing this quantum homework, and not. Schrödinger is grading, so right now I'm the cat who turned it in."
 
 assert 1 <= len(LINE) <= 280 and "\n" not in LINE and LINE.strip() == LINE
 
